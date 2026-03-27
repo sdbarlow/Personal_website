@@ -1,0 +1,219 @@
+<!doctype html>
+<html>
+<head>
+    <title>About Me</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tahoma&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            overflow: auto;
+            font-family: "Tahoma", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #1D52DD, #B3CDF0 60%, #9FC82A 90%);
+            min-height: 100vh;
+            color: #222;
+        }
+
+        /* XP-style window */
+        .xp-window {
+            max-width: 750px;
+            margin: 40px auto;
+            border: 2px solid #0054E3;
+            border-radius: 8px 8px 0 0;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+            background: #ECE9D8;
+        }
+
+        .title-bar {
+            background: linear-gradient(to bottom, #0A81F5, #0054E3 45%, #0A81F5);
+            color: white;
+            padding: 6px 10px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 6px 6px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        .title-bar-buttons {
+            display: flex;
+            gap: 2px;
+        }
+
+        .title-bar-btn {
+            width: 21px;
+            height: 21px;
+            background: linear-gradient(to bottom, #F5C842, #D4A012);
+            border: 1px solid #996B00;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+            color: #222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: default;
+        }
+
+        .title-bar-btn.close {
+            background: linear-gradient(to bottom, #E87A6E, #C4352A);
+            border-color: #8B1A10;
+            color: white;
+        }
+
+        .window-body {
+            padding: 30px 35px;
+        }
+
+        h1 {
+            font-family: "Tahoma", sans-serif;
+            font-size: 22px;
+            color: #003399;
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 24px;
+        }
+
+        .section {
+            margin-bottom: 22px;
+        }
+
+        .section h2 {
+            font-size: 14px;
+            color: #003399;
+            border-bottom: 1px solid #ACA899;
+            padding-bottom: 4px;
+            margin-bottom: 8px;
+        }
+
+        .section p, .section li {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        .section ul {
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 3px;
+        }
+
+        a {
+            color: #0066CC;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 6px;
+        }
+
+        .tag {
+            background: #D6DFF7;
+            border: 1px solid #8CA0D0;
+            border-radius: 3px;
+            padding: 2px 8px;
+            font-size: 11px;
+            color: #003399;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin: 20px auto 40px;
+            text-align: center;
+            width: 100%;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="xp-window">
+    <div class="title-bar">
+        <span>About Me - Seth</span>
+        <div class="title-bar-buttons">
+            <div class="title-bar-btn">&#8211;</div>
+            <div class="title-bar-btn">&#9633;</div>
+            <div class="title-bar-btn close">&#10005;</div>
+        </div>
+    </div>
+    <div class="window-body">
+
+        <h1>Seth</h1>
+        <p class="subtitle">Computer Science & Electrical Engineering · Kansas State University</p>
+
+        <div class="section">
+            <h2>About</h2>
+            <p>I'm a CS and Electrical Engineering student at Kansas State University with a passion for building software that people actually use. I love working across the full stack — from low-level circuit design and embedded systems to polished mobile apps with fluid animations.</p>
+        </div>
+
+        <div class="section">
+            <h2>Projects</h2>
+            <p><strong>Flex</strong> — A React Native hypertrophy training app I've been building from the ground up. Features include animated progress wheels, drag-and-drop workout management, circular calendar with infinite scroll, notification scheduling, analytics with D3/SVG charts, and offline-first architecture with iCloud sync via Zustand.</p>
+            <p style="margin-top: 8px;"><strong>Santa Phone</strong> — An interactive AI-powered Santa chatbot built on a Raspberry Pi 5 for a toy store. Uses voice activity detection, Groq Whisper for transcription, LLaMA for responses, and ElevenLabs for text-to-speech, all with interruptible audio playback and conversation memory.</p>
+        </div>
+
+        <div class="section">
+            <h2>Skills & Technologies</h2>
+            <div class="tag-container">
+                <span class="tag">Java</span>
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">React Native</span>
+                <span class="tag">HTML / CSS</span>
+                <span class="tag">Git</span>
+                <span class="tag">Zustand</span>
+                <span class="tag">Reanimated</span>
+                <span class="tag">D3.js</span>
+                <span class="tag">Flask</span>
+                <span class="tag">SQLAlchemy</span>
+                <span class="tag">Arduino</span>
+                <span class="tag">Raspberry Pi</span>
+                <span class="tag">Fusion 360</span>
+                <span class="tag">Blender</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Interests</h2>
+            <p>Outside of code, I'm into weightlifting, skiing, and hiking. I also spend time 3D modeling and printing — I use Fusion 360 for CAD and a Bambu Labs P1S for printing. I'm always looking for ways to combine my interests in hardware and software to build cool things.</p>
+        </div>
+
+        <div class="section">
+            <h2>Currently</h2>
+            <p>Working through my CS coursework (CIS 200, ECE 241), continuing to develop Flex, and learning new techniques in Blender for 3D rendering and animation.</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="back-link">
+    <a href="index.html">&larr; Back to Desktop</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,228 @@
+h1 {
+    color: blue;
+}
+
+body {
+    cursor: url('arrow.cur'), auto;
+}
+
+body.clicked {
+    cursor: url('appstrt.cur'), auto;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    filter: brightness(1.1);
+}
+
+#outermost{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    background: red;
+}
+
+img {
+    position: absolute;
+    -webkit-user-drag: none;
+    pointer-events: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#upper {
+    height: 96%;
+    z-index: 1;
+    width: 100%;
+}
+
+#sky {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(to bottom left, #1E56E0, #3570F0, #B3CDF0 80%);
+}
+
+    #clouds {
+        height: 64%;
+        width: 100%;
+        /* opacity: 0.7;
+        background: blue; */
+    }
+    
+    #ground {
+        position: relative;
+        height: 36%;
+        width: 100%;
+    }
+
+    #mountain-one {
+        position: absolute;
+        right: -7%;
+        top: -6%;
+        height: 20%;
+        width: 25%;
+        clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        background: #3E5AAF;
+    }
+
+    #mountain-two {
+        position: absolute;
+        right: -13%;
+        top: 0;
+        height: 20%;
+        width: 25%;
+        clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        background: #7776AD;
+    }
+    
+    #hill {
+        position: absolute;
+        height: 126%;
+        width: 100%;
+        bottom: 0;
+        background-image: linear-gradient(to bottom left, #2C401F, #4B6728, #587527, #8EAE2D, #8EAE2D, #2F4210);
+        clip-path: ellipse(100% 100% at 30% 100%);
+    }
+    
+    #valley {
+        position: absolute;
+        height: 29%;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        bottom: 0;
+    }
+
+    #valley svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+
+#lower {
+    display: flex;
+    justify-content: space-between;
+    height: 4%;
+    z-index: 1;
+    width: 100%;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom, #478BED 5%, #1D57D5 20%, #2559CF 70%, #113D9D 100%);
+}
+
+#time {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 100%;
+    border-left-width: 1px;
+    border-left-color: black;
+    border-left-style: solid;
+    background-image: linear-gradient(to bottom, #22B3F7 5%, #178FEA 20%, #0F91ED 70%, #1777D8 100%);
+}
+
+#time-text {
+    font-family: "Tahoma", sans-serif;
+    font-size: 12px;
+    color: white;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#start {
+    display: flex;
+    width: 90px;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    overflow: hidden;
+    border-right-width: 1px;
+    border-right-color: black;
+    border-right-style: solid;
+    background-image: linear-gradient(to bottom, #B0EBB1 5%, #3E9E32 20%, #51C354 70%, #347836 100%);
+}
+
+#start-text {
+    color: white;
+    text-shadow: 0 0 5px #000;
+    font-size: 30;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#windows {
+    width: 25%;
+}
+
+#resume-icon {
+    bottom: 150px;
+    left: 40px;
+    position: absolute;
+    z-index: 30;
+    height: 120px;
+    width: 100px;
+}
+
+#about-icon {
+    bottom: 300px;
+    left: 40px;
+    position: absolute;
+    background: none;
+    cursor: inherit;
+    z-index: 30;
+    height: 120px;
+    width: 100px;
+}
+
+
+#icon-upper {
+    display: flex;
+    height: 70%;
+    width: 100%;
+    user-select: none;
+    justify-content: center;
+    align-items: center;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#icon-lower {
+    display: flex;
+    height: 30%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#icon-text {
+    font-family: "Tahoma", sans-serif;
+    font-size: 15px;
+    text-shadow: 0 0 5px #000;
+    color: white;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Personal Webpage</title>
+        <link rel="stylesheet" href="fancy.css">
+    </head>
+    <body>
+        <div id="outermost">
+            <img src="background.jpeg" width="100%" height="100%" >
+            <div id="upper">
+                <a id="resume-icon" href="resume.html">
+                    <div id="icon-upper">
+                        <img src="Document.png" width="50%" height="50%" >
+                    </div>
+                    <div id="icon-lower">
+                        <text id="icon-text">Resume</text>
+                    </div>
+                </a>
+                <a id="about-icon" href="about.html">
+                    <div id="icon-upper">
+                        <img src="Question.png" width="50%" height="50%" >
+                    </div>
+                    <div id="icon-lower">
+                        <text id="icon-text">About Me</text>
+                    </div>
+                </a>
+                <div id="sky">
+                    <div id="clouds">
+
+                    </div>
+                    <div id="ground">
+                        <div id="mountain-one">
+
+                        </div>
+                        <div id="mountain-two">
+
+                        </div>
+                        <div id="hill">
+
+                        </div>
+                        <div id="valley">
+                            <svg width="100%" height="100%" viewBox="0 0 1706 207" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_3_4)">
+                            <path d="M0 70V207H1706V4H1648L1596.5 10L1498 12.5L1331 22.5L1231 24L842.5 27L618 31.5L487.5 35.5L0 70Z" fill="url(#paint0_linear_3_4)"/>
+                            <path d="M-0.5 41.5V77.5L95 70.5L273 55.5L412.5 47L585 36L743.5 31L921.5 29H1160L1326.5 25.5L1438.5 18.5L1549.5 16.5L1600.5 11.5L1628.5 9L1665.5 6H1706V0.5H1681.5H1634.66C1627.57 0.5 1620.51 1.25354 1613.58 2.7479L1606.03 4.37677C1601.02 5.45732 1595.93 6.15115 1590.81 6.4521L1547.5 9L1438.5 12.5L1326.5 20.5L1160 22.5L921.5 25L743.5 23.5L585 30L412.5 33H273L95 35.5L-0.5 41.5Z" fill="url(#paint1_linear_3_4)"/>
+                            </g>
+                            <defs>
+                            <linearGradient id="paint0_linear_3_4" x1="0" y1="105.5" x2="1706" y2="105.5" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#384D0B"/>
+                            <stop offset="0.259615" stop-color="#2C4B00"/>
+                            <stop offset="0.649038" stop-color="#2F4B04"/>
+                            <stop offset="1" stop-color="#1C3501"/>
+                            </linearGradient>
+                            <linearGradient id="paint1_linear_3_4" x1="-0.992539" y1="80.2847" x2="1706" y2="1.00023" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#13121B"/>
+                            <stop offset="0.1875" stop-color="#1C1021"/>
+                            <stop offset="0.355769" stop-color="#222F0F"/>
+                            <stop offset="0.581731" stop-color="#223600"/>
+                            <stop offset="0.788462" stop-color="#3A470F"/>
+                            <stop offset="1" stop-color="#303021"/>
+                            </linearGradient>
+                            <clipPath id="clip0_3_4">
+                            <rect width="1706" height="207" fill="white"/>
+                            </clipPath>
+                            </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="lower">
+                <div id="start">
+                    <div id="windows">
+                        
+                    </div>
+                    <text id="start-text">
+                        Start
+                    </text>
+                </div>
+                <div id="time">
+                    <text id="time-text">
+                        4:32 PM
+                    </text>
+                </div>
+            </div>
+        </div>
+        <script>
+            function updateTime() {
+                const now = new Date();
+                let hours = now.getHours();
+                const minutes = now.getMinutes().toString().padStart(2, '0');
+                const ampm = hours >= 12 ? 'PM' : 'AM';
+                hours = hours % 12 || 12;
+                document.getElementById('time-text').textContent = hours + ':' + minutes + ' ' + ampm;
+            }
+
+            updateTime();
+            setInterval(updateTime, 1000);
+
+                document.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('mousedown', () => {
+                        document.body.classList.add('clicked');
+                        setTimeout(() => {
+                            document.body.classList.remove('clicked');
+                        }, 300);
+                    });
+                });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,393 @@
+<!doctype html>
+<html>
+<head>
+    <title>Resume - Seth Barlow</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            overflow: auto;
+            font-family: "Tahoma", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #1D52DD, #B3CDF0 60%, #9FC82A 90%);
+            min-height: 100vh;
+            color: #222;
+        }
+
+        .xp-window {
+            max-width: 780px;
+            margin: 40px auto;
+            border: 2px solid #0054E3;
+            border-radius: 8px 8px 0 0;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+            background: #ECE9D8;
+        }
+
+        .title-bar {
+            background: linear-gradient(to bottom, #0A81F5, #0054E3 45%, #0A81F5);
+            color: white;
+            padding: 6px 10px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 6px 6px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        .title-bar-buttons {
+            display: flex;
+            gap: 2px;
+        }
+
+        .title-bar-btn {
+            width: 21px;
+            height: 21px;
+            background: linear-gradient(to bottom, #F5C842, #D4A012);
+            border: 1px solid #996B00;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+            color: #222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: default;
+        }
+
+        .title-bar-btn.close {
+            background: linear-gradient(to bottom, #E87A6E, #C4352A);
+            border-color: #8B1A10;
+            color: white;
+        }
+
+        .window-body {
+            padding: 30px 35px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #003399;
+            margin-bottom: 2px;
+        }
+
+        .contact-info {
+            font-size: 11px;
+            color: #555;
+            margin-bottom: 4px;
+        }
+
+        .links {
+            font-size: 11px;
+            margin-bottom: 20px;
+        }
+
+        .links a {
+            color: #0066CC;
+            text-decoration: none;
+            margin-right: 8px;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .summary {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+            background: #F5F3E8;
+            border: 1px solid #D5D2C0;
+            padding: 10px 14px;
+            margin-bottom: 22px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 13px;
+            font-weight: bold;
+            color: #003399;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 2px solid #0054E3;
+            padding-bottom: 3px;
+            margin-bottom: 10px;
+        }
+
+        .skills-list {
+            font-size: 12px;
+            color: #333;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .skill-tag {
+            background: #D6DFF7;
+            border: 1px solid #8CA0D0;
+            border-radius: 3px;
+            padding: 2px 8px;
+            font-size: 11px;
+            color: #003399;
+        }
+
+        .project {
+            margin-bottom: 14px;
+        }
+
+        .project-title {
+            font-size: 13px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .project-title a {
+            color: #0066CC;
+            text-decoration: none;
+            font-weight: normal;
+            font-size: 11px;
+        }
+
+        .project-title a:hover {
+            text-decoration: underline;
+        }
+
+        .project-desc {
+            font-size: 11px;
+            color: #666;
+            font-style: italic;
+            margin: 2px 0 4px;
+        }
+
+        .project ul, .job ul {
+            padding-left: 18px;
+            margin-top: 4px;
+        }
+
+        .project li, .job li {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 2px;
+        }
+
+        .job {
+            margin-bottom: 14px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .job-title {
+            font-size: 13px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .job-location {
+            font-size: 11px;
+            color: #666;
+        }
+
+        .job-role {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 4px;
+        }
+
+        .education-entry {
+            margin-bottom: 8px;
+        }
+
+        .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .edu-school {
+            font-size: 13px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .edu-location {
+            font-size: 11px;
+            color: #666;
+        }
+
+        .edu-program {
+            font-size: 12px;
+            color: #555;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin: 20px auto 40px;
+            text-align: center;
+            width: 100%;
+            font-size: 12px;
+        }
+
+        .back-link a {
+            color: #0066CC;
+            text-decoration: none;
+        }
+
+        .back-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="xp-window">
+    <div class="title-bar">
+        <span>Resume - Seth Barlow</span>
+        <div class="title-bar-buttons">
+            <div class="title-bar-btn">&#8211;</div>
+            <div class="title-bar-btn">&#9633;</div>
+            <div class="title-bar-btn close">&#10005;</div>
+        </div>
+    </div>
+    <div class="window-body">
+
+        <h1>Seth Barlow</h1>
+        <p class="contact-info">Denver, Colorado &nbsp;|&nbsp; 620-228-4356 &nbsp;|&nbsp; sethdbarlow@gmail.com</p>
+        <div class="links">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Blog</a>
+            <a href="#">Personal Portfolio</a>
+        </div>
+
+        <div class="summary">
+            Experienced Software Engineer skilled in JavaScript, Python, Flask, and React, with a background in laser operations and personal training. Detail-oriented, effective communicator, and adept at time management. Eager to apply diverse web development expertise to contribute to impactful projects.
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="section">
+            <div class="section-title">Technical Skills</div>
+            <div class="skills-list">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Flask</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">SASS</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Vite</span>
+                <span class="skill-tag">Next.js</span>
+                <span class="skill-tag">Django</span>
+            </div>
+        </div>
+        <div class="section">
+            <div class="section-title">Technical Projects</div>
+
+            <div class="project">
+                <div class="project-title">Ultima &nbsp;<a href="#">Github</a> &nbsp;|&nbsp; <a href="#">Demo</a></div>
+                <p class="project-desc">Luxurious and exclusive car rental experience. JavaScript, Python, Flask, Next.js w/ Tailwind.</p>
+                <ul>
+                    <li>Implemented Google Authentication for user login and registration, providing a secure and streamlined authentication process.</li>
+                    <li>Utilized PostgreSQL as the database management system, ensuring efficient and reliable data storage for customer information, car inventory, and rental transactions.</li>
+                    <li>Developed using Next.js with server-side rendering for fast and optimized web pages, enhancing user experience.</li>
+                </ul>
+            </div>
+
+            <div class="project">
+                <div class="project-title">Trivia Ball &nbsp;<a href="#">Github</a> &nbsp;|&nbsp; <a href="#">Demo</a></div>
+                <p class="project-desc">Web-based trivia game. JavaScript, React.</p>
+                <ul>
+                    <li>Built a highly customized and dynamic layout using HTML, CSS, and JavaScript to create a visually appealing and responsive application.</li>
+                    <li>Designed and implemented game mechanics, including score tracking, time limits, and level progression.</li>
+                    <li>Followed a structured approach to ensure efficient data storage and retrieval.</li>
+                </ul>
+            </div>
+
+            <div class="project">
+                <div class="project-title">Net Hive &nbsp;<a href="#">Github</a></div>
+                <p class="project-desc">Feature-rich Chat Room Web App. Next.js, Flask API, Redux.</p>
+                <ul>
+                    <li>Ensured messages are delivered instantly to recipients without the need for manual refreshing.</li>
+                    <li>Built using the Flask framework, the API follows REST principles for a RESTful architecture.</li>
+                    <li>Redux employed as a state management solution to efficiently handle client-side state and ensure a scalable UI.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="section">
+            <div class="section-title">Professional Experience</div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="job-title">B&W Trailer Hitches</span>
+                    <span class="job-location">Humboldt, Kansas</span>
+                </div>
+                <div class="job-role">
+                    <span>Laser Operator</span>
+                    <span>04/2017 - 04/2018</span>
+                </div>
+                <ul>
+                    <li>Operated and monitored laser cutting machines to ensure proper setup and calibration to produce precise metal parts.</li>
+                    <li>Collaborated with the programming team to troubleshoot and fix machine issues, minimizing downtime and ensuring timely completion of orders.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <span class="job-title">Vasa</span>
+                    <span class="job-location">Riverton, Utah</span>
+                </div>
+                <div class="job-role">
+                    <span>Personal Trainer</span>
+                    <span>04/2021 - 02/2022</span>
+                </div>
+                <ul>
+                    <li>Designed customized workout plans for clients based on their fitness goals and physical capabilities, resulting in increased client satisfaction.</li>
+                    <li>Motivated and encouraged clients to push past their limits and achieve their fitness milestones, resulting in a high client retention rate.</li>
+                </ul>
+            </div>
+        </div>
+
+    
+        <div class="section">
+            <div class="section-title">Education</div>
+            <div class="education-entry">
+                <div class="edu-header">
+                    <span class="edu-school">Flatiron School</span>
+                    <span class="edu-location">Denver, Colorado</span>
+                </div>
+                <p class="edu-program">Full Stack Web Development, Python with Flask and JavaScript program</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="back-link">
+    <a href="index.html">&larr; Back to Desktop</a>
+</div>
+
+</body>
+</html>
